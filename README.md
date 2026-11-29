@@ -87,9 +87,9 @@ I'm a B.Sc. Information Technology student at Siam University in Bangkok, gradua
 
 <table>
   <tr>
-    <td width="33%" valign="top"><img src="assets/wotr-crossing.webp" alt="Whispers of the River" width="100%"><br><b>Whispers of the River</b><br><sub>First-person horror · team lead</sub></td>
+    <td width="33%" valign="top"><img src="assets/wotr-temple.webp" alt="Whispers of the River: the ruined temple on the far bank at night" width="100%"><br><b>Whispers of the River</b><br><sub>First-person horror · team lead</sub></td>
     <td width="33%" valign="top"><img src="assets/biw-living.webp" alt="Buried at Isle Wood" width="100%"><br><b>Buried at Isle Wood</b><br><sub>1920s detective point-and-click</sub></td>
-    <td width="33%" valign="top"><img src="assets/mb-world.webp" alt="Mahabharat" width="100%"><br><b>Mahabharat</b><br><sub>Action RPG</sub></td>
+    <td width="33%" valign="top"><img src="assets/mb-agneyastra.webp" alt="Mahabharat: Arjuna's Agneyastra bursts over the Kaurava line" width="100%"><br><b>Mahabharat</b><br><sub>Action RPG · controller support</sub></td>
   </tr>
 </table>
 
