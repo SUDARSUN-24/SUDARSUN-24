@@ -51,10 +51,10 @@ I'm a B.Sc. Information Technology student at Siam University in Bangkok, gradua
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/SUDARSUN-24/vedant-assistant"><img src="assets/vedant.webp" alt="Vedant desktop assistant" width="100%"></a>
+      <a href="https://github.com/SUDARSUN-24/vedant-assistant"><img src="assets/vedant.webp" alt="Vedant voice assistant and its phone remote" width="100%"></a>
       <h3>Vedant</h3>
-      A voice AI assistant for Windows: talk or type, hear it answer, and let it set reminders and open apps.<br>
-      <sub><code>Python</code> <code>PySide6</code> <code>174 tests</code></sub><br>
+      A voice assistant for my Windows laptop that I can also use from my phone, anywhere. Say “Hey Vedant” and it does the task: adds a Trello card, asks Claude, messages a friend.<br>
+      <sub><code>Python</code> <code>Whisper</code> <code>Gemini API</code> <code>Tailscale</code> <code>146 tests</code></sub><br>
       <a href="https://github.com/SUDARSUN-24/vedant-assistant">Code</a>
     </td>
     <td width="50%" valign="top">
