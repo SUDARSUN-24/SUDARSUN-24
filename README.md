@@ -23,14 +23,14 @@ I'm a B.Sc. Information Technology student at Siam University in Bangkok, gradua
       <h3>Resonance</h3>
       A voice studio in the browser: type text, pick a voice and hear it read aloud with live captions.<br>
       <sub><code>JavaScript</code> <code>Web Speech API</code></sub><br>
-      <a href="https://resonancesun.netlify.app/">Live</a> · <a href="https://github.com/SUDARSUN-24/Resonance">Code</a>
+      <a href="https://resonancesun.netlify.app/">Live</a> · <a href="https://github.com/SUDARSUN-24/Resonance">Code</a> · <a href="https://sudasun.vercel.app/work/resonance">Case study</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://siam-library.vercel.app/"><img src="assets/library-home.webp" alt="Siam Library book preview" width="100%"></a>
       <h3>Siam Library</h3>
       Book previews for my university library: read a sample, then see if the book is on the shelf and where.<br>
       <sub><code>Next.js</code> <code>TypeScript</code> <code>Prisma</code> <code>PostgreSQL</code></sub><br>
-      <a href="https://siam-library.vercel.app/">Live</a> · <a href="https://github.com/SUDARSUN-24/siam-library">Code</a>
+      <a href="https://siam-library.vercel.app/">Live</a> · <a href="https://github.com/SUDARSUN-24/siam-library">Code</a> · <a href="https://sudasun.vercel.app/work/siam-library">Case study</a>
     </td>
   </tr>
   <tr>
@@ -39,14 +39,14 @@ I'm a B.Sc. Information Technology student at Siam University in Bangkok, gradua
       <h3>CanteenFlow</h3>
       Campus food pre-order for my university: order from a stall, pick a pickup slot, follow it live. Stalls accept or reject on their own page.<br>
       <sub><code>Node.js</code> <code>Express</code> <code>SQLite / Turso</code> <code>61 tests</code></sub><br>
-      <a href="https://canteenflow-three.vercel.app/">Live</a> · <a href="https://github.com/SUDARSUN-24/CanteenFLow">Code</a>
+      <a href="https://canteenflow-three.vercel.app/">Live</a> · <a href="https://github.com/SUDARSUN-24/CanteenFLow">Code</a> · <a href="https://sudasun.vercel.app/work/canteenflow">Case study</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://velonixsun.vercel.app/"><img src="assets/velonix.webp" alt="Velonix 3D vehicle showroom" width="100%"></a>
       <h3>Velonix Customs</h3>
       A 3D vehicle showroom: rotate five vehicles, customise one in the configurator and rev its engine.<br>
       <sub><code>JavaScript</code> <code>Three.js</code></sub><br>
-      <a href="https://velonixsun.vercel.app/">Live</a> · <a href="https://github.com/SUDARSUN-24/Velonix">Code</a>
+      <a href="https://velonixsun.vercel.app/">Live</a> · <a href="https://github.com/SUDARSUN-24/Velonix">Code</a> · <a href="https://sudasun.vercel.app/work/velonix">Case study</a>
     </td>
   </tr>
   <tr>
@@ -55,14 +55,14 @@ I'm a B.Sc. Information Technology student at Siam University in Bangkok, gradua
       <h3>Vedant</h3>
       A voice assistant for my Windows laptop that I can also use from my phone, anywhere. Say “Hey Vedant” and it does the task: adds a Trello card, asks Claude, messages a friend.<br>
       <sub><code>Python</code> <code>Whisper</code> <code>Gemini API</code> <code>Tailscale</code> <code>146 tests</code></sub><br>
-      <a href="https://github.com/SUDARSUN-24/vedant-assistant">Code</a>
+      <a href="https://github.com/SUDARSUN-24/vedant-assistant">Code</a> · <a href="https://sudasun.vercel.app/work/vedant">Case study</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/SUDARSUN-24/khun-chuay"><img src="assets/khun-chuay-menu.webp" alt="Khun Chuay LINE bot menu" width="100%"></a>
       <h3>Khun Chuay</h3>
       A LINE bot for Thailand: split bills with PromptPay QR codes and get PM2.5 and rain alerts.<br>
       <sub><code>JavaScript</code> <code>Cloudflare Workers</code></sub><br>
-      <a href="https://github.com/SUDARSUN-24/khun-chuay">Code</a>
+      <a href="https://github.com/SUDARSUN-24/khun-chuay">Code</a> · <a href="https://sudasun.vercel.app/work/khun-chuay">Case study</a>
     </td>
   </tr>
   <tr>
@@ -87,9 +87,9 @@ I'm a B.Sc. Information Technology student at Siam University in Bangkok, gradua
 
 <table>
   <tr>
-    <td width="33%" valign="top"><img src="assets/wotr-temple.webp" alt="Whispers of the River: the ruined temple on the far bank at night" width="100%"><br><b>Whispers of the River</b><br><sub>First-person horror · solo</sub></td>
-    <td width="33%" valign="top"><img src="assets/biw-living.webp" alt="Buried at Isle Wood" width="100%"><br><b>Buried at Isle Wood</b><br><sub>1920s detective point-and-click</sub></td>
-    <td width="33%" valign="top"><img src="assets/mb-agneyastra.webp" alt="Mahabharat: Arjuna's Agneyastra bursts over the Kaurava line" width="100%"><br><b>Mahabharat</b><br><sub>Action RPG · controller support</sub></td>
+    <td width="33%" valign="top"><img src="assets/wotr-temple.webp" alt="Whispers of the River: the ruined temple on the far bank at night" width="100%"><br><b><a href="https://sudasun.vercel.app/work/whispers">Whispers of the River</a></b><br><sub>First-person horror · solo</sub></td>
+    <td width="33%" valign="top"><img src="assets/biw-living.webp" alt="Buried at Isle Wood" width="100%"><br><b><a href="https://sudasun.vercel.app/work/isle-wood">Buried at Isle Wood</a></b><br><sub>1920s detective point-and-click</sub></td>
+    <td width="33%" valign="top"><img src="assets/mb-agneyastra.webp" alt="Mahabharat: Arjuna's Agneyastra bursts over the Kaurava line" width="100%"><br><b><a href="https://sudasun.vercel.app/work/mahabharat">Mahabharat</a></b><br><sub>Action RPG · controller support</sub></td>
   </tr>
 </table>
 
