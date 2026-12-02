@@ -37,8 +37,8 @@ I'm a B.Sc. Information Technology student at Siam University in Bangkok, gradua
     <td width="50%" valign="top">
       <a href="https://canteenflow-three.vercel.app/"><img src="assets/canteenflow.webp" alt="CanteenFlow campus food pre-order" width="100%"></a>
       <h3>CanteenFlow</h3>
-      Campus food pre-order for my university: order from a stall, pick a pickup slot, follow it live. Stalls accept or reject on their own page.<br>
-      <sub><code>Node.js</code> <code>Express</code> <code>SQLite / Turso</code> <code>61 tests</code></sub><br>
+      Campus food pre-order for my university: order from a stall, pick a pickup slot, follow it live. Stalls accept or reject on their own page, and the kitchen cooks from a live ticket screen.<br>
+      <sub><code>Node.js</code> <code>Express</code> <code>SQLite / Turso</code> <code>82 tests</code></sub><br>
       <a href="https://canteenflow-three.vercel.app/">Live</a> · <a href="https://github.com/SUDARSUN-24/CanteenFLow">Code</a> · <a href="https://sudasun.vercel.app/work/canteenflow">Case study</a>
     </td>
     <td width="50%" valign="top">
