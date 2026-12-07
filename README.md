@@ -67,6 +67,17 @@ I'm a B.Sc. Information Technology student at Siam University in Bangkok, gradua
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://sudarsun-24.github.io/levelup-daily/"><img src="assets/levelup-daily.webp" alt="LevelUp Daily home screen: day score, level, streak, the next tasks and today's brain games" width="100%"></a>
+      <h3>LevelUp Daily</h3>
+      A habit tracker that works like an RPG: tasks, habits, goals and a journal earn XP, plus seven short brain games. Works offline.<br>
+      <sub><code>JavaScript</code> <code>Canvas</code> <code>Web Audio</code> <code>40 tests</code></sub><br>
+      <a href="https://sudarsun-24.github.io/levelup-daily/">Live</a> · <a href="https://github.com/SUDARSUN-24/levelup-daily">Code</a>
+    </td>
+    <td width="50%" valign="top">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://sample-hotel-demo.netlify.app/"><img src="assets/sample-hotel.webp" alt="Sample Hotel website" width="100%"></a>
       <h3>Sample Hotel</h3>
       A Thai/English hotel site with a room booking backend and a voice concierge.<br>
