@@ -74,6 +74,11 @@ I'm a B.Sc. Information Technology student at Siam University in Bangkok, gradua
       <a href="https://sudarsun-24.github.io/levelup-daily/">Live</a> · <a href="https://github.com/SUDARSUN-24/levelup-daily">Code</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://baan-saffron.pages.dev/"><img src="assets/baan-saffron.webp" alt="Baan Saffron demo: a phone order card and the kitchen ticket screen" width="100%"></a>
+      <h3>Baan Saffron</h3>
+      A restaurant ordering demo: guests order from a QR code at the table, the kitchen sees the ticket live, and staff and the owner have their own screens.<br>
+      <sub><code>React</code> <code>TypeScript</code> <code>Cloudflare Workers</code> <code>D1</code> <code>Durable Objects</code></sub><br>
+      <a href="https://baan-saffron.pages.dev/">Live</a> · <a href="https://github.com/SUDARSUN-24/baan-saffron">Code</a>
     </td>
   </tr>
   <tr>
