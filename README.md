@@ -44,7 +44,7 @@ I'm a B.Sc. Information Technology student at Siam University in Bangkok, gradua
     <td width="50%" valign="top">
       <a href="https://velonixsun.vercel.app/"><img src="assets/velonix.webp" alt="Velonix 3D vehicle showroom" width="100%"></a>
       <h3>Velonix Customs</h3>
-      A 3D vehicle showroom: rotate five vehicles, customise one in the configurator and rev its engine.<br>
+      A 3D vehicle showroom: rotate fourteen vehicles, customise one in the configurator and rev its engine.<br>
       <sub><code>JavaScript</code> <code>Three.js</code></sub><br>
       <a href="https://velonixsun.vercel.app/">Live</a> · <a href="https://github.com/SUDARSUN-24/Velonix">Code</a> · <a href="https://sudasun.vercel.app/work/velonix">Case study</a>
     </td>
