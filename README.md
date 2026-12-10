@@ -14,6 +14,8 @@
 
 I'm a B.Sc. Information Technology student at Siam University in Bangkok, graduating in May 2027. I design, build and test my own projects from start to finish: websites, web apps, desktop tools and games. I'm looking for a **front-end internship or junior role from January 2027**, in Bangkok or remote.
 
+My game **Whispers of the River** won **first place at the Skylab Game Jam 2026** at Siam University (team of two, I led it).
+
 ## Selected work
 
 <table>
@@ -103,7 +105,7 @@ I'm a B.Sc. Information Technology student at Siam University in Bangkok, gradua
 
 <table>
   <tr>
-    <td width="33%" valign="top"><img src="assets/wotr-temple.webp" alt="Whispers of the River: the ruined temple on the far bank at night" width="100%"><br><b><a href="https://sudasun.vercel.app/work/whispers">Whispers of the River</a></b><br><sub>First-person horror · team project, I led it</sub></td>
+    <td width="33%" valign="top"><img src="assets/wotr-temple.webp" alt="Whispers of the River: the ruined temple on the far bank at night" width="100%"><br><b><a href="https://sudasun.vercel.app/work/whispers">Whispers of the River</a></b><br><sub>First-person horror · team project, I led it<br><b>First place, Skylab Game Jam 2026</b> (Siam University)</sub></td>
     <td width="33%" valign="top"><img src="assets/biw-living.webp" alt="Buried at Isle Wood" width="100%"><br><b><a href="https://sudasun.vercel.app/work/isle-wood">Buried at Isle Wood</a></b><br><sub>1920s detective point-and-click</sub></td>
     <td width="33%" valign="top"><img src="assets/mb-agneyastra.webp" alt="Mahabharat: Arjuna's Agneyastra bursts over the Kaurava line" width="100%"><br><b><a href="https://sudasun.vercel.app/work/mahabharat">Mahabharat</a></b><br><sub>Action RPG · controller support</sub></td>
   </tr>
