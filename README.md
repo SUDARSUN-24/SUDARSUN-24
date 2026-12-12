@@ -109,6 +109,11 @@ My game **Whispers of the River** won **first place at the Skylab Game Jam 2026*
     <td width="33%" valign="top"><img src="assets/biw-living.webp" alt="Buried at Isle Wood" width="100%"><br><b><a href="https://sudasun.vercel.app/work/isle-wood">Buried at Isle Wood</a></b><br><sub>1920s detective point-and-click</sub></td>
     <td width="33%" valign="top"><img src="assets/mb-agneyastra.webp" alt="Mahabharat: Arjuna's Agneyastra bursts over the Kaurava line" width="100%"><br><b><a href="https://sudasun.vercel.app/work/mahabharat">Mahabharat</a></b><br><sub>Action RPG · controller support</sub></td>
   </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="assets/mb-war-ring-800.webp" alt="Mahabharat war day 10: hundreds of soldiers form a ring on the field of Kurukshetra while Arjuna faces Bhishma" width="100%"><br><sub>Mahabharat · war day 10: the armies ring Arjuna and Bhishma</sub></td>
+    <td width="33%" valign="top"><img src="assets/mb-war-karna-800.webp" alt="Mahabharat: Karna in golden armour under a glowing arch before his duel with Arjuna" width="100%"><br><sub>Mahabharat · Karna's entrance before his duel with Arjuna</sub></td>
+    <td width="33%" valign="top"><img src="assets/mb-war-finisher-800.webp" alt="Mahabharat war day 18: a glowing burst behind Bhima as he defeats Duryodhana under a red sky" width="100%"><br><sub>Mahabharat · war day 18: Bhima's finishing blow on Duryodhana</sub></td>
+  </tr>
 </table>
 
 <sub>The game repos are private. You can see more on my <a href="https://sudasun.vercel.app">portfolio</a>, and I can give a demo on request.</sub>
