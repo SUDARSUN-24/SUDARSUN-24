@@ -14,7 +14,7 @@
 
 I'm a B.Sc. Information Technology student at Siam University in Bangkok, graduating in May 2027. I design, build and test my own projects from start to finish: websites, web apps, desktop tools and games. I'm looking for a **front-end internship or junior role from January 2027**, in Bangkok or remote.
 
-My game **Whispers of the River** won **first place at the Skylab Game Jam 2026** at Siam University (team of two, I led it).
+My game **Whispers of the River** won **first place at the Skylab Game Jam 2026** at Siam University (team of two, I led it), and **The Last Frequency** placed in the **top three at the AI Game Making hackathon** (Bangkok Bank × MIT Media Lab, team of two).
 
 ## Selected work
 
@@ -101,6 +101,15 @@ My game **Whispers of the River** won **first place at the Skylab Game Jam 2026*
   </tr>
 </table>
 
+## Browser games
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://scheppers.itch.io/the-last-frequency"><img src="assets/tlf-forest-800.webp" alt="The Last Frequency: a dark forest road at night with a radio tower and a lit cabin, signal emitter in hand" width="100%"></a><br><b><a href="https://sudasun.vercel.app/work/the-last-frequency">The Last Frequency</a></b><br>First-person horror that runs in the browser. Follow a missing daughter's voice on the radio to the signal that is silencing the world. I made the story, voices, sound, the forest level and the cutscenes.<br><sub><code>Three.js</code> <code>Rapier</code> <code>Howler.js</code> <code>ElevenLabs</code> <code>Playwright</code><br><b>Top three, AI Game Making hackathon 2026</b> (Bangkok Bank × MIT Media Lab) · team of two</sub><br><a href="https://scheppers.itch.io/the-last-frequency">Play on itch.io</a> · <a href="https://github.com/scheppersstudio/the-last-frequency">Code</a></td>
+    <td width="50%" valign="top"><a href="https://tuk-tuk-rush.pages.dev/"><img src="assets/tuk-dusk-800.webp" alt="Bangkok Tuk-Tuk Rush: a blue tuk-tuk on a busy Bangkok street at sunset" width="100%"></a><br><b><a href="https://sudasun.vercel.app/work/tuk-tuk-rush">Bangkok Tuk-Tuk Rush</a></b><br>An endless tuk-tuk ride through five Bangkok districts. Pick up passengers, haggle the fare and honk traffic out of the way. Plays on phones and desktop.<br><sub><code>Three.js</code> <code>Vite</code> <code>Web Audio</code> <code>Cloudflare D1</code></sub><br><a href="https://tuk-tuk-rush.pages.dev/">Play</a></td>
+  </tr>
+</table>
+
 ## Games in Godot 4
 
 <table>
@@ -116,7 +125,7 @@ My game **Whispers of the River** won **first place at the Skylab Game Jam 2026*
   </tr>
 </table>
 
-<sub>The game repos are private. You can see more on my <a href="https://sudasun.vercel.app">portfolio</a>, and I can give a demo on request.</sub>
+<sub>The Godot game repos are private. You can see more on my <a href="https://sudasun.vercel.app">portfolio</a>, and I can give a demo on request.</sub>
 
 ## Tools
 
