@@ -56,7 +56,7 @@ My game **Whispers of the River** won **first place at the Skylab Game Jam 2026*
       <a href="https://github.com/SUDARSUN-24/vedant-assistant"><img src="assets/vedant.webp" alt="Vedant voice assistant and its phone remote" width="100%"></a>
       <h3>Vedant</h3>
       A voice assistant for my Windows laptop that I can also use from my phone, anywhere. Say “Hey Vedant” and it does the task: adds a Trello card, asks Claude, messages a friend.<br>
-      <sub><code>Python</code> <code>Whisper</code> <code>Gemini API</code> <code>Tailscale</code> <code>146 tests</code></sub><br>
+      <sub><code>Python</code> <code>Whisper</code> <code>Gemini API</code> <code>Tailscale</code> <code>185 tests</code></sub><br>
       <a href="https://github.com/SUDARSUN-24/vedant-assistant">Code</a> · <a href="https://sudasun.vercel.app/work/vedant">Case study</a>
     </td>
     <td width="50%" valign="top">
