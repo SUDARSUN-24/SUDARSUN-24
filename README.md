@@ -101,12 +101,16 @@ My game **Whispers of the River** won **first place at the Skylab Game Jam 2026*
   </tr>
 </table>
 
-## Browser games
+## Browser games and 3D
 
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://scheppers.itch.io/the-last-frequency"><img src="assets/tlf-forest-800.webp" alt="The Last Frequency: a dark forest road at night with a radio tower and a lit cabin, signal emitter in hand" width="100%"></a><br><b><a href="https://sudasun.vercel.app/work/the-last-frequency">The Last Frequency</a></b><br>First-person horror that runs in the browser. Follow a missing daughter's voice on the radio to the signal that is silencing the world. I made the story, voices, sound, the forest level and the cutscenes.<br><sub><code>Three.js</code> <code>Rapier</code> <code>Howler.js</code> <code>ElevenLabs</code> <code>Playwright</code><br><b>1st runner-up, Bangkok Bank × MIT Media Lab AI &amp; Robotics Hackathon 2026</b> (AI Game Making) · team of two</sub><br><a href="https://sudasun.vercel.app/work/the-last-frequency#award"><img src="assets/hackathon-sudasun-pitch-638.webp" alt="Me presenting The Last Frequency on stage at the Bangkok Bank × MIT Media Lab AI &amp; Robotics Hackathon 2026" width="49%"></a> <a href="https://sudasun.vercel.app/work/the-last-frequency#award"><img src="assets/hackathon-sudasun-title-638.webp" alt="Me on stage in front of The Last Frequency title screen" width="49%"></a><br><a href="https://scheppers.itch.io/the-last-frequency">Play on itch.io</a> · <a href="https://github.com/scheppersstudio/the-last-frequency">Code</a></td>
     <td width="50%" valign="top"><a href="https://tuk-tuk-rush.pages.dev/"><img src="assets/tuk-dusk-800.webp" alt="Bangkok Tuk-Tuk Rush: a blue tuk-tuk on a busy Bangkok street at sunset" width="100%"></a><br><b><a href="https://sudasun.vercel.app/work/tuk-tuk-rush">Bangkok Tuk-Tuk Rush</a></b><br>An endless tuk-tuk ride through five Bangkok districts. Pick up passengers, haggle the fare and honk traffic out of the way. Plays on phones and desktop.<br><sub><code>Three.js</code> <code>Vite</code> <code>Web Audio</code> <code>Cloudflare D1</code></sub><br><a href="https://tuk-tuk-rush.pages.dev/">Play</a> · <a href="https://github.com/SUDARSUN-24/tuk-tuk-rush">Code</a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://ember-sanctum.baan-saffron.workers.dev/"><img src="assets/ember-swords-800.webp" alt="Ember Sanctum: the hero in a village square at dusk under a fan of glowing swords" width="100%"></a><br><b><a href="https://sudasun.vercel.app/work/ember-sanctum">Ember Sanctum</a></b><br>A 3D action game: fly, call flying swords and cut houses in half through ten waves, each with its own boss. Every model, sound and song is made in code.<br><sub><code>Three.js</code> <code>WebGL</code> <code>Web Audio</code> <code>Playwright</code></sub><br><a href="https://ember-sanctum.baan-saffron.workers.dev/">Play</a> · <a href="https://sudasun.vercel.app/work/ember-sanctum">Case study</a></td>
+    <td width="50%" valign="top"><a href="https://sudasun.vercel.app/work/meshprep"><img src="assets/meshprep-soldier-800.webp" alt="MeshPrep: a soldier from my Mahabharat game after the one-click fix, 67 percent smaller" width="100%"></a><br><b><a href="https://sudasun.vercel.app/work/meshprep">MeshPrep</a></b> (tool)<br>Gets AI-made 3D models ready for a game: smaller files, feet on the floor, and a skeleton with animations if the model has none. It runs in the browser and uploads nothing.<br><sub><code>React</code> <code>TypeScript</code> <code>Three.js</code> <code>WebAssembly</code> <code>28 tests</code></sub><br><a href="https://sudasun.vercel.app/work/meshprep">Case study</a> · not online yet</td>
   </tr>
 </table>
 
@@ -114,7 +118,7 @@ My game **Whispers of the River** won **first place at the Skylab Game Jam 2026*
 
 <table>
   <tr>
-    <td width="33%" valign="top"><img src="assets/wotr-temple.webp" alt="Whispers of the River: the ruined temple on the far bank at night" width="100%"><br><b><a href="https://sudasun.vercel.app/work/whispers">Whispers of the River</a></b><br><sub>First-person horror · team project, I led it<br><b>First place, Skylab Game Jam 2026</b> (Siam University)</sub></td>
+    <td width="33%" valign="top"><img src="assets/wotr-temple2-800.webp" alt="Whispers of the River: a man in orange robes walks ahead toward a large ruined stone temple in the jungle at night, seen with an oil lamp in hand." width="100%"><br><b><a href="https://sudasun.vercel.app/work/whispers">Whispers of the River</a></b><br><sub>First-person horror · team project, I led it<br><b>First place, Skylab Game Jam 2026</b> (Siam University)</sub></td>
     <td width="33%" valign="top"><img src="assets/biw-living.webp" alt="Buried at Isle Wood" width="100%"><br><b><a href="https://sudasun.vercel.app/work/isle-wood">Buried at Isle Wood</a></b><br><sub>1920s detective point-and-click</sub></td>
     <td width="33%" valign="top"><img src="assets/mb-agneyastra.webp" alt="Mahabharat: Arjuna's Agneyastra bursts over the Kaurava line" width="100%"><br><b><a href="https://sudasun.vercel.app/work/mahabharat">Mahabharat</a></b><br><sub>Action RPG · controller support</sub></td>
   </tr>
